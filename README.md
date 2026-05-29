@@ -109,7 +109,7 @@ Best Model Selected → Retrained on 100% → Deployed to New Data
 AI_forMarketing/
 ├── AI_for_Marketing_Project_Code.ipynb   # Main analysis notebook
 ├── abb_new_updated.csv                   # New properties for deployment
-├── Data & AI Driven Marketing_Team2.pdf  # Project presentation slides
+├── Data & AI Driven Marketing.pdf  # Project presentation slides
 └── README.md
 ```
 
